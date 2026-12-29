@@ -121,7 +121,7 @@ $VERBOSE && echo "Starting jar with options: $OPTS"
 if [[ $(uname) == "Linux" ]]; then
   $VERBOSE && echo "java command:" java  -jar ./cruelandunusual/target/CruelAndUnusual.jar $OPTS
   java$DEBUG  -jar ./cruelandunusual/target/CruelAndUnusual.jar $OPTS
-elif [[ $(uname) == "MacOS" ]]; then
+elif [[ $(uname) == "Darwin" ]]; then
   $VERBOSE && echo "java command:" java -XstartOnFirstThread -jar ./cruelandunusual/target/CruelAndUnusual.jar $OPTS
   java  -XstartOnFirstThread -jar ./cruelandunusual/target/CruelAndUnusual.jar $OPTS
 fi
